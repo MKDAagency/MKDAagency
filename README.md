@@ -1,55 +1,61 @@
-# MKDA Digital Marketing Agency
+[![MKDA Digital Marketing Agency: video, websites and social that bring in clients](images/hero-en.jpg)](https://www.mkdaagency.com/en)
 
-MKDA designs and builds digital products, AI systems and marketing infrastructure for businesses that want more visibility and stronger operational control.
+**English** · [Italiano](README.it.md)
+
+We are a digital marketing agency in Aprilia, near Rome. **We shoot the videos, build the websites, publish and measure what brings you clients.** The software and AI we use every day, we build ourselves.
+
+**[Book a call](https://mkda-platform.vercel.app/mkda-appuntamenti)** · [See the work](https://www.mkdaagency.com/en/portfolio) · [Website](https://www.mkdaagency.com/en) · [Instagram](https://instagram.com/mkda_agency)
+
+## What we do for you
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://www.mkdaagency.com/en/competenze"><img src="images/video-en.jpg" alt="Video" width="100%"></a><br>Cinematic videos, vertical reels and photo shoots, with drone and gimbal.</td>
+<td width="50%" valign="top"><a href="https://www.mkdaagency.com/en/competenze"><img src="images/web-en.jpg" alt="Websites and apps" width="100%"></a><br>Landing pages, business websites, redesigns and custom applications.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://www.mkdaagency.com/en/competenze"><img src="images/ecommerce-en.jpg" alt="E-commerce" width="100%"></a><br>Online stores looked after from catalogue to payment.</td>
+<td width="50%" valign="top"><a href="https://www.mkdaagency.com/en/competenze"><img src="images/social-en.jpg" alt="Social and ads" width="100%"></a><br>Social profiles, graphics, Google Business Profile, Meta, Google and TikTok Ads.</td>
+</tr>
+</table>
+
+Inside every project: **AI automations** and **one-to-one strategy consulting**.
+
+## Free for your business
+
+[![MKDA Skills: your brand, your voice, Claude learns it](https://raw.githubusercontent.com/MKDAagency/mkda-skills/main/docs/images/hero-en.jpg)](https://github.com/MKDAagency/mkda-skills)
+
+Three free skills that teach Claude, the AI assistant, your brand and your voice: **video scripts, social content and PDF proposals**. No coding needed.
+
+**[Get MKDA Skills, free](https://github.com/MKDAagency/mkda-skills)**
 
 ## What we build
 
-- SaaS products
-- AI systems for marketing and operations
-- Websites and landing pages
-- Internal tools and public demos
+### MKDA City
 
-## Selected work
+[![MKDA City: a 3D city with a park, taxis and the houses where clients live](images/city.jpg)](https://mkda-platform.vercel.app/citta-mkda)
 
-### ReviewBoost
-A review management platform built to help businesses collect, track and improve Google reviews through QR codes, smart links and dashboard analytics.
+Our own management platform turned into a 3D city: every person is a client, placed where they are in their journey with us. You can walk through it in your browser, with sample names and numbers. The same platform handles proposals, remotely signed contracts, payments, reminders and bookings.
 
-### Web experiences
-Websites and landing pages created to support positioning, lead generation and product communication.
+**[Walk through the city](https://mkda-platform.vercel.app/citta-mkda)**
 
-### Automation systems
-AI solutions designed to reduce repetitive work and improve execution across marketing and operations.
+## Work we are proud of
 
-### Internal tools
-Selected tools built to simplify daily processes and support faster delivery.
+| Client | Field | What we did |
+|---|---|---|
+| **Vitalenta Agriboutique** | Hospitality | video, drone and photography in Val d'Orcia |
+| **Wish Dance** | E-commerce | Shopify in three languages, content and in-studio videos |
+| **Demèn Boutique Hotel** | Hospitality | brand identity, video and content |
+| **Kelsi & Dominique** | Personal brand | dance film shot in Rome |
 
-## Tech stack
+**[See the full portfolio](https://www.mkdaagency.com/en/portfolio)**
 
-Next.js  
-React  
-TypeScript  
-Vercel  
-Supabase  
-Stripe  
-Resend
+## Built with
 
-## AI tools
+Next.js · React · TypeScript · Three.js · Tailwind CSS · Supabase · Vercel · Shopify · Claude
 
-OpenAI  
-Claude  
-Gemini  
-Kimi
+## Let's talk
 
-## Explore the repositories
+You have the project. **We make it visible.**
 
-The pinned repositories below highlight selected products, systems and experiments developed by MKDA.
-
-## Contact
-
-Website: [mkdaagency.com](https://mkdaagency.com)  
-Email: [mkdadigitalmarketing@gmail.com](mailto:mkdadigitalmarketing@gmail.com)
-
-## MKDA
-
-You have the project.  
-We make it visible.
+**[Book a call](https://mkda-platform.vercel.app/mkda-appuntamenti)** · [Email](mailto:mkdadigitalmarketing@gmail.com) · [WhatsApp](https://wa.me/393534765706) · [Instagram](https://instagram.com/mkda_agency) · [TikTok](https://www.tiktok.com/@mkda_agency) · [LinkedIn](https://www.linkedin.com/in/matteo-kiramarios/)
