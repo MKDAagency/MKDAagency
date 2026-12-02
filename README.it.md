@@ -25,7 +25,7 @@ Dentro ogni progetto: **automazioni AI** e **consulenza strategica one-to-one**.
 
 [![MKDA Skills: il tuo brand, la tua voce, Claude li impara](https://raw.githubusercontent.com/MKDAagency/mkda-skills/main/docs/images/hero-it.jpg)](https://github.com/MKDAagency/mkda-skills)
 
-Tre skill gratuite che insegnano a Claude, l'assistente AI, il tuo brand e la tua voce: **script video, contenuti social e preventivi in PDF**. Non serve saper programmare.
+Quattro skill gratuite che insegnano a Claude, l'assistente AI, il tuo brand e la tua voce: **script video, contenuti social, preventivi in PDF e montaggio video**. Non serve saper programmare.
 
 **[Prendi MKDA Skills, gratis](https://github.com/MKDAagency/mkda-skills/blob/main/README.it.md)**
 
