@@ -35,7 +35,7 @@ Quattro skill gratuite che insegnano a Claude, l'assistente AI, il tuo brand e l
 
 [![Città MKDA: una città 3D con il parco, i taxi e le case dei clienti](images/city.jpg)](https://mkda-platform.vercel.app/citta-mkda)
 
-Il nostro gestionale trasformato in una città 3D: ogni persona è un cliente e sta dove si trova nel lavoro con noi. Ci puoi passeggiare dal browser, con nomi e numeri d'esempio. La stessa piattaforma gestisce preventivi, contratti firmati a distanza, pagamenti, promemoria e prenotazioni.
+Il nostro gestionale trasformato in una città 3D: ogni persona è un cliente e sta dove si trova nel lavoro con noi. Ci puoi passeggiare dal browser, con nomi e numeri d'esempio. La stessa piattaforma gestisce preventivi, contratti firmati a distanza, pagamenti, promemoria e prenotazioni. A ogni fattura calcola anche quanto mettere da parte per tasse e contributi, acconti compresi, e quando si paga.
 
 **[Passeggia nella città](https://mkda-platform.vercel.app/citta-mkda)**
 

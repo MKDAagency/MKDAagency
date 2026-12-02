@@ -35,7 +35,7 @@ Four free skills that teach Claude, the AI assistant, your brand and your voice:
 
 [![MKDA City: a 3D city with a park, taxis and the houses where clients live](images/city.jpg)](https://mkda-platform.vercel.app/citta-mkda)
 
-Our own management platform turned into a 3D city: every person is a client, placed where they are in their journey with us. You can walk through it in your browser, with sample names and numbers. The same platform handles proposals, remotely signed contracts, payments, reminders and bookings.
+Our own management platform turned into a 3D city: every person is a client, placed where they are in their journey with us. You can walk through it in your browser, with sample names and numbers. The same platform handles proposals, remotely signed contracts, payments, reminders and bookings. On every invoice it also works out how much to set aside for tax and contributions, advance payments included, and when each one is due.
 
 **[Walk through the city](https://mkda-platform.vercel.app/citta-mkda)**
 
