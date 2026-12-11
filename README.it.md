@@ -25,7 +25,15 @@ Dentro ogni progetto: **automazioni AI** e **consulenza strategica one-to-one**.
 
 [![MKDA Skills: il tuo brand, la tua voce, Claude li impara](https://raw.githubusercontent.com/MKDAagency/mkda-skills/main/docs/images/hero-it.jpg)](https://github.com/MKDAagency/mkda-skills)
 
-Cinque skill gratuite che insegnano a Claude, l'assistente AI, il tuo brand e la tua voce: **script video, contenuti social, preventivi in PDF, montaggio video e appunti delle call**. Non serve saper programmare.
+Cinque skill gratuite che insegnano a Claude, l'assistente AI, il tuo brand e la tua voce. Non serve saper programmare, e ogni correzione che fai diventa una regola.
+
+| Skill | Cosa fa |
+|---|---|
+| 🎬 **mkda-script** | script video con gancio, messaggio e chiusura, in un documento da spuntare mentre giri |
+| 🎨 **mkda-content** | caroselli, storie e reel nei tuoi colori, controllati prima che tu li veda |
+| ✂️ **mkda-editing** | monta il video in CapCut: tagli, audio, musica, colore, sottotitoli |
+| 📄 **mkda-proposals** | preventivi in PDF con i tuoi servizi, con prezzi che metti solo tu |
+| 🎙️ **mkda-call** | entra nella call Google Meet, prende appunti e scrive il verbale con i prossimi passi |
 
 **[Prendi MKDA Skills, gratis](https://github.com/MKDAagency/mkda-skills/blob/main/README.it.md)**
 
@@ -35,7 +43,15 @@ Cinque skill gratuite che insegnano a Claude, l'assistente AI, il tuo brand e la
 
 [![Città MKDA: una città 3D con il parco, i taxi e le case dei clienti](images/city.jpg)](https://mkda-platform.vercel.app/citta-mkda)
 
-Il nostro gestionale trasformato in una città 3D: ogni persona è un cliente e sta dove si trova nel lavoro con noi. Ci puoi passeggiare dal browser, con nomi e numeri d'esempio. La stessa piattaforma gestisce preventivi, contratti firmati a distanza, pagamenti, promemoria e prenotazioni. A ogni fattura calcola anche quanto mettere da parte per tasse e contributi, acconti compresi, e quando si paga.
+Il nostro gestionale trasformato in una città 3D: ogni persona è un cliente e sta dove si trova nel lavoro con noi. Chi aspetta un preventivo è nella casa dei lead, chi lavora con noi nel loft degli attivi, gli ex clienti al parco. Ci puoi passeggiare dal browser, con nomi e numeri d'esempio.
+
+Sotto la città c'è la piattaforma con cui lavoriamo ogni giorno:
+
+- **preventivi e contratti**, firmati anche a distanza da un link;
+- **pagamenti e promemoria**, con il testo del sollecito che cambia in base al ritardo;
+- **prenotazioni** con pagina pubblica, al posto di Calendly;
+- **tasse**: a ogni fattura calcola quanto mettere da parte, acconti compresi, e quando si paga;
+- **call**: dopo ogni riunione le attività decise finiscono nella scheda del cliente.
 
 **[Passeggia nella città](https://mkda-platform.vercel.app/citta-mkda)**
 

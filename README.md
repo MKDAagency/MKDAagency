@@ -25,7 +25,15 @@ Inside every project: **AI automations** and **one-to-one strategy consulting**.
 
 [![MKDA Skills: your brand, your voice, Claude learns it](https://raw.githubusercontent.com/MKDAagency/mkda-skills/main/docs/images/hero-en.jpg)](https://github.com/MKDAagency/mkda-skills)
 
-Five free skills that teach Claude, the AI assistant, your brand and your voice: **video scripts, social content, PDF proposals, video editing and meeting notes**. No coding needed.
+Five free skills that teach Claude, the AI assistant, your brand and your voice. No coding needed, and every correction you make becomes a rule.
+
+| Skill | What it does |
+|---|---|
+| 🎬 **mkda-script** | video scripts with hook, message and closing, in a document you tick while filming |
+| 🎨 **mkda-content** | carousels, stories and reels in your colours, checked before you see them |
+| ✂️ **mkda-editing** | edits your video in CapCut: cuts, audio, music, colour, captions |
+| 📄 **mkda-proposals** | PDF proposals with your services, with prices only you set |
+| 🎙️ **mkda-call** | joins your Google Meet call, takes notes and writes the minutes with next steps |
 
 **[Get MKDA Skills, free](https://github.com/MKDAagency/mkda-skills)**
 
@@ -35,7 +43,15 @@ Five free skills that teach Claude, the AI assistant, your brand and your voice:
 
 [![MKDA City: a 3D city with a park, taxis and the houses where clients live](images/city.jpg)](https://mkda-platform.vercel.app/citta-mkda)
 
-Our own management platform turned into a 3D city: every person is a client, placed where they are in their journey with us. You can walk through it in your browser, with sample names and numbers. The same platform handles proposals, remotely signed contracts, payments, reminders and bookings. On every invoice it also works out how much to set aside for tax and contributions, advance payments included, and when each one is due.
+Our own management platform turned into a 3D city: every person is a client, placed where they are in their journey with us. Leads waiting for a proposal live in one house, active clients in the loft, past clients in the park. You can walk through it in your browser, with sample names and numbers.
+
+Under the city is the platform we work with every day:
+
+- **proposals and contracts**, signed remotely from a link too;
+- **payments and reminders**, with reminder wording that changes with how late a payment is;
+- **bookings** with a public page, in place of Calendly;
+- **tax**: on every invoice it works out how much to set aside, advance payments included, and when it is due;
+- **calls**: after every meeting, the tasks agreed land in the client's file.
 
 **[Walk through the city](https://mkda-platform.vercel.app/citta-mkda)**
 
